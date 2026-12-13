@@ -4,6 +4,12 @@ A 3D skateboarding game set in a concrete skate plaza inside a leafy city park a
 
 Runs in any modern browser, on desktop and on phones.
 
+## Screenshots
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/25abf145-13e7-45d0-b575-0c1c08d68a77" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/370156d0-29db-48a2-a9b0-abc72b06e03d" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/0874f689-f6e3-4be5-aa1d-49502fa1d06a" />
+
+
 ## Features
 
 - **The park:** a deep bowl, a big quarter pipe, a six-stair with a handrail and hubba ledges, a funbox, a kicker, a flat bar, a manual pad, seat walls, planters, benches, paths, trees and a pond you can fall into.
@@ -54,14 +60,6 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000.
-
-## Deploy with GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. In the repo, go to **Settings > Pages**.
-3. Under **Build and deployment**, pick **Deploy from a branch**, choose `main` and the `/ (root)` folder, then save.
-4. The game will be live at `https://<your-username>.github.io/<repo-name>/` after a minute or two.
-
 ## Tech
 
 - [three.js](https://threejs.org/) r128, loaded from cdnjs
